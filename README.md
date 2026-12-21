@@ -1,74 +1,68 @@
-# Does Social Media Popularity Translate into Electoral Success?
+# Social Media Popularity and Electoral Success in the 2023 Turkish Elections
 
-## An Analysis of the 2023 Turkish General Elections
-
-**Author:** Yiğit Tanrıverdi  
-**Course:** DSA210
-
-## Project Overview
-
-This project investigates the relationship between Twitter popularity and electoral performance during the 2023 Turkish general elections. It examines whether political parties and presidential candidates with greater online popularity also received higher vote shares.
+**Yiğit Tanrıverdi | DSA210**
 
 ## Motivation
 
-Social media plays an important role in political communication and election campaigns. However, online popularity may not accurately reflect voting preferences. This project aims to measure the relationship between social media indicators and official election results, and identify differences between online popularity and electoral performance.
+During elections, political parties and candidates receive a lot of attention on social media. I am interested in whether this attention is also reflected in election results. For example, does a party with more Twitter followers actually receive more votes?
+
+I chose the 2023 Turkish elections to explore this question using real social media data and official election results.
 
 ## Research Questions
 
-1. Is there a positive relationship between political parties' Twitter follower counts and their vote shares?
-2. Is follower growth during the election campaign associated with electoral performance?
-3. Is posting frequency associated with vote share?
-4. Which political parties have the largest differences between their online popularity and electoral rankings?
-5. How did the online popularity of presidential candidates change before, between, and after the two election rounds?
-
-## Hypotheses
-
-- **H0:** There is no monotonic association between pre-election Twitter follower counts and political parties' vote shares.
-- **H1:** There is a positive monotonic association between pre-election Twitter follower counts and political parties' vote shares.
-
-Follower growth and posting activity will be examined in additional analyses.
+- Is there a relationship between the number of Twitter followers a political party has and its vote share?
+- Do parties that gain more followers during the campaign perform better in the election?
+- Is the frequency of Twitter posts related to election results?
+- Which parties show the biggest differences between their Twitter rankings and actual election rankings?
+- How did the popularity of presidential candidates change between the two rounds?
 
 ## Data Sources
 
-- [#Secim2023 Dataset — Harvard Dataverse](https://doi.org/10.7910/DVN/QJA1ZW): Historical Twitter account information and profile statistics collected by the VIRAL Lab at Sabancı University.
-- [Supreme Election Council of Türkiye (YSK)](https://www.ysk.gov.tr/): Official presidential and parliamentary election results, including vote shares.
+| Dataset | Information to be used |
+| --- | --- |
+| [#Secim2023 – Harvard Dataverse](https://doi.org/10.7910/DVN/QJA1ZW) | Twitter account information, follower counts, and posting activity |
+| [YSK – Official Election Results](https://www.ysk.gov.tr/) | Vote counts and vote shares for political parties and presidential candidates |
 
-## Scope and Methodology
+I plan to use Twitter data from March to June 2023. For comparisons with election results, I will use data collected before each election date.
 
-The main analysis will focus on political parties with verified matching Twitter account records and official parliamentary election results. A separate descriptive analysis will compare the four first-round presidential candidates, subject to data availability. The planned social media observation period is March–June 2023, with only pre-election records used for comparisons against election outcomes.
+The main analysis will include parliamentary parties for which both Twitter statistics and official vote results are available. I also plan to examine the four presidential candidates separately. Depending on the available data, I may compare political visibility across cities as an additional part of the project.
 
-1. Collect and inspect the datasets and verify account identities.
-2. Clean missing and duplicate records and merge the datasets.
-3. Calculate follower growth, posting activity, and ranking differences.
-4. Perform exploratory data analysis and create visualizations.
-5. Use Spearman rank correlation and a permutation test to evaluate the main hypothesis.
-6. Conduct sensitivity checks and interpret the findings.
+## Hypotheses
 
-If sufficient city-level trend data are available, a regional visibility analysis may be added as an extension.
+My main hypothesis focuses on the relationship between follower counts before the election and the vote shares of political parties.
+
+- **H0:** There is no monotonic relationship between Twitter follower counts and vote shares (Spearman's rho = 0).
+- **H1:** Parties with more Twitter followers tend to receive higher vote shares (Spearman's rho > 0).
+
+I will also explore follower growth and posting frequency to see whether they are related to election performance.
+
+## Methodology
+
+1. **Data preparation:** Identify the relevant political accounts, clean the Twitter data, and match them with the official election results.
+2. **Exploratory data analysis:** Compare follower counts, follower growth, posting frequency, and vote shares using graphs and summary statistics.
+3. **Statistical analysis:** Use Spearman correlation and a permutation test to examine the main hypothesis.
+4. **Comparison:** Identify differences between Twitter rankings and election rankings, and check whether the results change when the largest parties are excluded.
+5. **Discussion:** Interpret the findings and consider the limitations of the data.
+
+The number of parties included will depend on the available account records. Since there are only four first-round presidential candidates, that part will mainly consist of descriptive comparisons.
 
 ## Tools
 
-Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, and SciPy.
-
-## Expected Outcomes
-
-The project will quantify the relationship between online popularity and electoral performance, highlight differences in rankings, and discuss whether follower counts are a useful indicator of election outcomes.
+The analysis will be carried out in Python using Pandas, NumPy, Matplotlib, Seaborn, and SciPy. The code and results will be shared in a Jupyter Notebook.
 
 ## Limitations
 
-Twitter users may not represent all voters. Following a political account does not necessarily indicate support, and automated accounts may affect follower counts. The number of matched parties may also limit statistical power. Observed associations cannot establish causation.
+Twitter followers do not necessarily represent actual voters. People can follow multiple parties, and automated accounts can affect follower counts. Any relationship found in this study will therefore be interpreted carefully, without assuming that social media popularity causes election success.
 
-## Project Progress
+## Project Status
 
-- [x] Topic selection
-- [x] Research questions and initial hypotheses
-- [x] Data source identification
-- [ ] Data collection and verification
-- [ ] Data cleaning and feature engineering
-- [ ] Exploratory data analysis
-- [ ] Hypothesis testing and visualizations
-- [ ] Results and discussion
+- [x] Choose a topic and identify data sources
+- [x] Define research questions and hypotheses
+- [ ] Collect and clean data
+- [ ] Explore and visualize the data
+- [ ] Test the hypotheses
+- [ ] Discuss the results
 
 ## Reference
 
-Najafi et al. (2024). *First public dataset to study 2023 Turkish general election*. Scientific Reports. [https://doi.org/10.1038/s41598-024-58006-w](https://doi.org/10.1038/s41598-024-58006-w)
+Najafi et al. (2024). *First public dataset to study 2023 Turkish general election*. Scientific Reports. [Read the paper](https://doi.org/10.1038/s41598-024-58006-w)
