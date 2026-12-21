@@ -54,15 +54,6 @@ The analysis will be carried out in Python using Pandas, NumPy, Matplotlib, Seab
 
 Twitter followers do not necessarily represent actual voters. People can follow multiple parties, and automated accounts can affect follower counts. Any relationship found in this study will therefore be interpreted carefully, without assuming that social media popularity causes election success.
 
-## Project Status
-
-- [x] Choose a topic and identify data sources
-- [x] Define research questions and hypotheses
-- [ ] Collect and clean data
-- [ ] Explore and visualize the data
-- [ ] Test the hypotheses
-- [ ] Discuss the results
-
 ## Reference
 
 Najafi et al. (2024). *First public dataset to study 2023 Turkish general election*. Scientific Reports. [Read the paper](https://doi.org/10.1038/s41598-024-58006-w)
