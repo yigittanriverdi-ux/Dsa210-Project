@@ -1,0 +1,97 @@
+election,round,province,start,end,valid_lists,visibility_leader,visibility_pct,vote_leader,vote_pct,same_leader
+parliament,1,Adana,2023-03-01,2023-05-13,10560,ADALET VE KALKINMA PARTİSİ,18.172348,ADALET VE KALKINMA PARTİSİ,30.391249,True
+parliament,1,Ankara,2023-03-01,2023-05-13,10572,ADALET VE KALKINMA PARTİSİ,19.315172,ADALET VE KALKINMA PARTİSİ,32.112345,True
+parliament,1,Antalya,2023-03-01,2023-05-13,10605,ADALET VE KALKINMA PARTİSİ,18.981612,CUMHURİYET HALK PARTİSİ,32.612064,False
+parliament,1,Bursa,2023-03-01,2023-05-13,10532,ADALET VE KALKINMA PARTİSİ,18.287125,ADALET VE KALKINMA PARTİSİ,38.858814,True
+parliament,1,Diyarbakır,2023-03-01,2023-05-13,10526,ADALET VE KALKINMA PARTİSİ,17.870036,YEŞİLLER VE SOL GELECEK PARTİSİ,62.600324,False
+parliament,1,Eskişehir,2023-03-01,2023-05-13,10524,ADALET VE KALKINMA PARTİSİ,18.367541,CUMHURİYET HALK PARTİSİ,34.415163,False
+parliament,1,Gaziantep,2023-03-01,2023-05-13,10569,ADALET VE KALKINMA PARTİSİ,18.592109,ADALET VE KALKINMA PARTİSİ,44.884731,True
+parliament,1,Kayseri,2023-03-01,2023-05-13,10556,ADALET VE KALKINMA PARTİSİ,18.245548,ADALET VE KALKINMA PARTİSİ,40.597106,True
+parliament,1,Konya,2023-03-01,2023-05-13,10522,ADALET VE KALKINMA PARTİSİ,18.285497,ADALET VE KALKINMA PARTİSİ,48.072522,True
+parliament,1,Mersin,2023-03-01,2023-05-13,10561,ADALET VE KALKINMA PARTİSİ,18.151690,CUMHURİYET HALK PARTİSİ,31.147234,False
+parliament,1,İstanbul,2023-03-01,2023-05-13,10589,ADALET VE KALKINMA PARTİSİ,19.048069,ADALET VE KALKINMA PARTİSİ,35.777790,True
+parliament,1,İzmir,2023-03-01,2023-05-13,10575,ADALET VE KALKINMA PARTİSİ,19.309693,CUMHURİYET HALK PARTİSİ,41.485686,False
+parliament,1,Adana,2023-05-01,2023-05-13,1840,ADALET VE KALKINMA PARTİSİ,13.315217,ADALET VE KALKINMA PARTİSİ,30.391249,True
+parliament,1,Ankara,2023-05-01,2023-05-13,1916,ADALET VE KALKINMA PARTİSİ,13.935282,ADALET VE KALKINMA PARTİSİ,32.112345,True
+parliament,1,Antalya,2023-05-01,2023-05-13,1816,ADALET VE KALKINMA PARTİSİ,13.546256,CUMHURİYET HALK PARTİSİ,32.612064,False
+parliament,1,Bursa,2023-05-01,2023-05-13,1838,ADALET VE KALKINMA PARTİSİ,11.806311,ADALET VE KALKINMA PARTİSİ,38.858814,True
+parliament,1,Diyarbakır,2023-05-01,2023-05-13,1853,ADALET VE KALKINMA PARTİSİ,12.412304,YEŞİLLER VE SOL GELECEK PARTİSİ,62.600324,False
+parliament,1,Eskişehir,2023-05-01,2023-05-13,1821,ADALET VE KALKINMA PARTİSİ,13.234487,CUMHURİYET HALK PARTİSİ,34.415163,False
+parliament,1,Gaziantep,2023-05-01,2023-05-13,1883,ADALET VE KALKINMA PARTİSİ,12.639405,ADALET VE KALKINMA PARTİSİ,44.884731,True
+parliament,1,Kayseri,2023-05-01,2023-05-13,1849,ADALET VE KALKINMA PARTİSİ,12.547323,ADALET VE KALKINMA PARTİSİ,40.597106,True
+parliament,1,Konya,2023-05-01,2023-05-13,1879,ADALET VE KALKINMA PARTİSİ,12.187334,ADALET VE KALKINMA PARTİSİ,48.072522,True
+parliament,1,Mersin,2023-05-01,2023-05-13,1882,ADALET VE KALKINMA PARTİSİ,12.061637,CUMHURİYET HALK PARTİSİ,31.147234,False
+parliament,1,İstanbul,2023-05-01,2023-05-13,1868,ADALET VE KALKINMA PARTİSİ,17.184154,ADALET VE KALKINMA PARTİSİ,35.777790,True
+parliament,1,İzmir,2023-05-01,2023-05-13,1845,ADALET VE KALKINMA PARTİSİ,13.875339,CUMHURİYET HALK PARTİSİ,41.485686,False
+parliament,1,Adana,2023-05-07,2023-05-13,989,CUMHURİYET HALK PARTİSİ,17.290192,ADALET VE KALKINMA PARTİSİ,30.391249,False
+parliament,1,Ankara,2023-05-07,2023-05-13,1037,CUMHURİYET HALK PARTİSİ,17.357763,ADALET VE KALKINMA PARTİSİ,32.112345,False
+parliament,1,Antalya,2023-05-07,2023-05-13,981,CUMHURİYET HALK PARTİSİ,16.819572,CUMHURİYET HALK PARTİSİ,32.612064,True
+parliament,1,Bursa,2023-05-07,2023-05-13,1010,CUMHURİYET HALK PARTİSİ,17.029703,ADALET VE KALKINMA PARTİSİ,38.858814,False
+parliament,1,Diyarbakır,2023-05-07,2023-05-13,1001,CUMHURİYET HALK PARTİSİ,17.582418,YEŞİLLER VE SOL GELECEK PARTİSİ,62.600324,False
+parliament,1,Eskişehir,2023-05-07,2023-05-13,976,CUMHURİYET HALK PARTİSİ,16.803279,CUMHURİYET HALK PARTİSİ,34.415163,True
+parliament,1,Gaziantep,2023-05-07,2023-05-13,1012,CUMHURİYET HALK PARTİSİ,17.391304,ADALET VE KALKINMA PARTİSİ,44.884731,False
+parliament,1,Kayseri,2023-05-07,2023-05-13,994,CUMHURİYET HALK PARTİSİ,17.907445,ADALET VE KALKINMA PARTİSİ,40.597106,False
+parliament,1,Konya,2023-05-07,2023-05-13,986,CUMHURİYET HALK PARTİSİ,16.734280,ADALET VE KALKINMA PARTİSİ,48.072522,False
+parliament,1,Mersin,2023-05-07,2023-05-13,1026,CUMHURİYET HALK PARTİSİ,16.959064,CUMHURİYET HALK PARTİSİ,31.147234,True
+parliament,1,İstanbul,2023-05-07,2023-05-13,1003,ADALET VE KALKINMA PARTİSİ,17.148554,ADALET VE KALKINMA PARTİSİ,35.777790,True
+parliament,1,İzmir,2023-05-07,2023-05-13,988,CUMHURİYET HALK PARTİSİ,18.522267,CUMHURİYET HALK PARTİSİ,41.485686,True
+president,1,Adana,2023-03-01,2023-05-13,10560,Muharrem İnce,10.606061,Kemal Kılıçdaroğlu,50.886837,False
+president,1,Ankara,2023-03-01,2023-05-13,10572,Muharrem İnce,10.452138,Kemal Kılıçdaroğlu,47.323051,False
+president,1,Antalya,2023-03-01,2023-05-13,10605,Muharrem İnce,10.231023,Kemal Kılıçdaroğlu,53.125677,False
+president,1,Bursa,2023-03-01,2023-05-13,10532,Muharrem İnce,10.064565,Recep Tayyip Erdoğan,51.471624,False
+president,1,Diyarbakır,2023-03-01,2023-05-13,10526,Muharrem İnce,10.326810,Kemal Kılıçdaroğlu,71.954300,False
+president,1,Eskişehir,2023-03-01,2023-05-13,10524,Muharrem İnce,10.480806,Kemal Kılıçdaroğlu,50.387132,False
+president,1,Gaziantep,2023-03-01,2023-05-13,10569,Muharrem İnce,10.682184,Recep Tayyip Erdoğan,59.763480,False
+president,1,Kayseri,2023-03-01,2023-05-13,10556,Muharrem İnce,9.965896,Recep Tayyip Erdoğan,63.331012,False
+president,1,Konya,2023-03-01,2023-05-13,10522,Muharrem İnce,9.836533,Recep Tayyip Erdoğan,68.939962,False
+president,1,Mersin,2023-03-01,2023-05-13,10561,Muharrem İnce,9.942240,Kemal Kılıçdaroğlu,57.179872,False
+president,1,İstanbul,2023-03-01,2023-05-13,10589,Muharrem İnce,10.775333,Kemal Kılıçdaroğlu,48.555910,False
+president,1,İzmir,2023-03-01,2023-05-13,10575,Muharrem İnce,10.609929,Kemal Kılıçdaroğlu,63.311293,False
+president,1,Adana,2023-05-01,2023-05-13,1840,Muharrem İnce,16.739130,Kemal Kılıçdaroğlu,50.886837,False
+president,1,Ankara,2023-05-01,2023-05-13,1916,Muharrem İnce,16.597077,Kemal Kılıçdaroğlu,47.323051,False
+president,1,Antalya,2023-05-01,2023-05-13,1816,Muharrem İnce,15.693833,Kemal Kılıçdaroğlu,53.125677,False
+president,1,Bursa,2023-05-01,2023-05-13,1838,Muharrem İnce,16.594124,Recep Tayyip Erdoğan,51.471624,False
+president,1,Diyarbakır,2023-05-01,2023-05-13,1853,Muharrem İnce,17.754992,Kemal Kılıçdaroğlu,71.954300,False
+president,1,Eskişehir,2023-05-01,2023-05-13,1821,Muharrem İnce,16.913784,Kemal Kılıçdaroğlu,50.387132,False
+president,1,Gaziantep,2023-05-01,2023-05-13,1883,Muharrem İnce,17.472119,Recep Tayyip Erdoğan,59.763480,False
+president,1,Kayseri,2023-05-01,2023-05-13,1849,Muharrem İnce,15.575987,Recep Tayyip Erdoğan,63.331012,False
+president,1,Konya,2023-05-01,2023-05-13,1879,Muharrem İnce,14.475785,Recep Tayyip Erdoğan,68.939962,False
+president,1,Mersin,2023-05-01,2023-05-13,1882,Muharrem İnce,15.940489,Kemal Kılıçdaroğlu,57.179872,False
+president,1,İstanbul,2023-05-01,2023-05-13,1868,Muharrem İnce,17.451820,Kemal Kılıçdaroğlu,48.555910,False
+president,1,İzmir,2023-05-01,2023-05-13,1845,Muharrem İnce,15.067751,Kemal Kılıçdaroğlu,63.311293,False
+president,1,Adana,2023-05-07,2023-05-13,989,Sinan Oğan,21.334681,Kemal Kılıçdaroğlu,50.886837,False
+president,1,Ankara,2023-05-07,2023-05-13,1037,Muharrem İnce,21.986500,Kemal Kılıçdaroğlu,47.323051,False
+president,1,Antalya,2023-05-07,2023-05-13,981,Sinan Oğan,21.100917,Kemal Kılıçdaroğlu,53.125677,False
+president,1,Bursa,2023-05-07,2023-05-13,1010,Muharrem İnce,21.782178,Recep Tayyip Erdoğan,51.471624,False
+president,1,Diyarbakır,2023-05-07,2023-05-13,1001,Muharrem İnce,24.375624,Kemal Kılıçdaroğlu,71.954300,False
+president,1,Eskişehir,2023-05-07,2023-05-13,976,Muharrem İnce,22.745902,Kemal Kılıçdaroğlu,50.387132,False
+president,1,Gaziantep,2023-05-07,2023-05-13,1012,Muharrem İnce,24.011858,Recep Tayyip Erdoğan,59.763480,False
+president,1,Kayseri,2023-05-07,2023-05-13,994,Sinan Oğan,20.724346,Recep Tayyip Erdoğan,63.331012,False
+president,1,Konya,2023-05-07,2023-05-13,986,Sinan Oğan,20.689655,Recep Tayyip Erdoğan,68.939962,False
+president,1,Mersin,2023-05-07,2023-05-13,1026,Sinan Oğan,21.539961,Kemal Kılıçdaroğlu,57.179872,False
+president,1,İstanbul,2023-05-07,2023-05-13,1003,Sinan Oğan,23.828514,Kemal Kılıçdaroğlu,48.555910,False
+president,1,İzmir,2023-05-07,2023-05-13,988,Sinan Oğan,21.153846,Kemal Kılıçdaroğlu,63.311293,False
+president,2,Adana,2023-05-15,2023-05-27,1869,Kemal Kılıçdaroğlu,17.870519,Kemal Kılıçdaroğlu,54.043249,True
+president,2,Ankara,2023-05-15,2023-05-27,1881,Kemal Kılıçdaroğlu,18.819777,Kemal Kılıçdaroğlu,51.233384,True
+president,2,Antalya,2023-05-15,2023-05-27,1898,Kemal Kılıçdaroğlu,19.072708,Kemal Kılıçdaroğlu,57.349918,True
+president,2,Bursa,2023-05-15,2023-05-27,1845,Kemal Kılıçdaroğlu,18.807588,Recep Tayyip Erdoğan,54.660541,False
+president,2,Diyarbakır,2023-05-15,2023-05-27,1886,Kemal Kılıçdaroğlu,17.338282,Kemal Kılıçdaroğlu,71.655924,True
+president,2,Eskişehir,2023-05-15,2023-05-27,1810,Kemal Kılıçdaroğlu,18.563536,Kemal Kılıçdaroğlu,55.407788,True
+president,2,Gaziantep,2023-05-15,2023-05-27,1817,Kemal Kılıçdaroğlu,18.271877,Recep Tayyip Erdoğan,62.722450,False
+president,2,Kayseri,2023-05-15,2023-05-27,1833,Kemal Kılıçdaroğlu,16.202946,Recep Tayyip Erdoğan,67.893807,False
+president,2,Konya,2023-05-15,2023-05-27,1888,Kemal Kılıçdaroğlu,17.796610,Recep Tayyip Erdoğan,72.993436,False
+president,2,Mersin,2023-05-15,2023-05-27,1838,Kemal Kılıçdaroğlu,17.029380,Kemal Kılıçdaroğlu,60.268699,True
+president,2,İstanbul,2023-05-15,2023-05-27,1879,Kemal Kılıçdaroğlu,16.285258,Kemal Kılıçdaroğlu,51.782332,True
+president,2,İzmir,2023-05-15,2023-05-27,1852,Kemal Kılıçdaroğlu,19.006479,Kemal Kılıçdaroğlu,67.133884,True
+president,2,Adana,2023-05-21,2023-05-27,1001,Kemal Kılıçdaroğlu,31.368631,Kemal Kılıçdaroğlu,54.043249,True
+president,2,Ankara,2023-05-21,2023-05-27,1011,Kemal Kılıçdaroğlu,34.718101,Kemal Kılıçdaroğlu,51.233384,True
+president,2,Antalya,2023-05-21,2023-05-27,1034,Kemal Kılıçdaroğlu,34.526112,Kemal Kılıçdaroğlu,57.349918,True
+president,2,Bursa,2023-05-21,2023-05-27,991,Kemal Kılıçdaroğlu,34.409687,Recep Tayyip Erdoğan,54.660541,False
+president,2,Diyarbakır,2023-05-21,2023-05-27,1013,Kemal Kılıçdaroğlu,32.181639,Kemal Kılıçdaroğlu,71.655924,True
+president,2,Eskişehir,2023-05-21,2023-05-27,973,Kemal Kılıçdaroğlu,34.429599,Kemal Kılıçdaroğlu,55.407788,True
+president,2,Gaziantep,2023-05-21,2023-05-27,957,Kemal Kılıçdaroğlu,34.273772,Recep Tayyip Erdoğan,62.722450,False
+president,2,Kayseri,2023-05-21,2023-05-27,1000,Kemal Kılıçdaroğlu,29.600000,Recep Tayyip Erdoğan,67.893807,False
+president,2,Konya,2023-05-21,2023-05-27,1024,Kemal Kılıçdaroğlu,32.519531,Recep Tayyip Erdoğan,72.993436,False
+president,2,Mersin,2023-05-21,2023-05-27,993,Kemal Kılıçdaroğlu,31.419940,Kemal Kılıçdaroğlu,60.268699,True
+president,2,İstanbul,2023-05-21,2023-05-27,1004,Kemal Kılıçdaroğlu,29.382470,Kemal Kılıçdaroğlu,51.782332,True
+president,2,İzmir,2023-05-21,2023-05-27,996,Kemal Kılıçdaroğlu,35.341365,Kemal Kılıçdaroğlu,67.133884,True

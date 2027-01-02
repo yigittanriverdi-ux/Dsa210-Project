@@ -18,6 +18,7 @@ DATA = Path(__file__).resolve().parents[1] / 'data'
 OUT = DATA / 'processed'
 TR = ZoneInfo('Europe/Istanbul')
 INDEPENDENTS = 'BAĞIMSIZLAR'
+YSP = 'YEŞİLLER VE SOL GELECEK PARTİSİ'
 PERIODS = {1: ('2023-03-01', '2023-05-13'), 2: ('2023-05-15', '2023-05-27')}
 
 
@@ -50,7 +51,6 @@ ALIASES = {
     'ADALET VE KALKINMA PARTİSİ': r'akparti|^akp(?!inar)|akp$|akpyi',
     'CUMHURİYET HALK PARTİSİ': r'chp',
     'MİLLİYETÇİ HAREKET PARTİSİ': r'mhp',
-    'YEŞİLLER VE SOL GELECEK PARTİSİ': r'yesilsol|^ysp(ye)?$',
     'BÜYÜK BİRLİK PARTİSİ': r'bbp$|^buyukbirlik$',
     'YENİDEN REFAH PARTİSİ': r'yenidenrefah|^yrp$',
     'TÜRKİYE İŞÇİ PARTİSİ': r'^tip(e|li)$|^tipsenin|^biroykemalebiroytipe$',
@@ -60,6 +60,21 @@ ALIASES = {
     'HAK VE ÖZGÜRLÜKLER PARTİSİ': r'^hakpar$',
     'HALKIN KURTULUŞ PARTİSİ': r'^hkp$',
 }
+
+
+@lru_cache(None)
+def group_labels(label):
+    """Search three related names, keeping the official 2023 ballot key."""
+    k = key(label)
+    tags = set()
+    if 'yesilsol' in k or 'yesillervesolgelecekpartisi' in k or k in ('ysp', 'yspye'):
+        tags.add('ysp')
+    if 'hdp' in k or 'halklarindemokratikpartisi' in k:
+        tags.add('hdp')
+    # Avoid matching arbitrary words beginning with "dem", e.g. Demokrasi.
+    if 'demparti' in k or 'halklarinesitlikvedemokrasipartisi' in k or k == 'dem':
+        tags.add('dem')
+    return frozenset(tags)
 
 
 def make_matcher(parties, candidates):
@@ -72,6 +87,8 @@ def make_matcher(parties, candidates):
         k = key(label)
         found = {n for n, term in names.items() if term in k}
         found.update(n for n, pattern in patterns.items() if pattern.search(k))
+        if group_labels(label):
+            found.add(YSP)
         if any(t in k for t in ['yesilsolparti', 'demokratiksolparti', 'yesillervesolparti']):
             found.discard('SOL PARTİ')
         if 'anavatanpartisi' in k:
@@ -123,6 +140,7 @@ def read_trends(source, cities, match):
     daily = defaultdict(Counter)
     labels = Counter()
     log = []
+    audit = defaultdict(Counter)
     archive = ZipFile(source) if source.is_file() else None
     try:
         for item in manifest:
@@ -160,11 +178,19 @@ def read_trends(source, cities, match):
                     day['lists'] += 1
                     # One hit per entity in each nonempty list, even with multiple hashtags.
                     hits = set()
+                    tags = set()
                     for topic in set(topics):
+                        tags.update(group_labels(topic))
                         for name in match(topic):
                             labels[rnd, name, topic] += 1
                             hits.add(name)
                     day.update(hits)
+                    if tags:
+                        row = audit[city, rnd]
+                        row.update(tags)
+                        row['overlap'] += int(len(tags) > 1)
+                        row['extra'] += len(tags) - 1
+                        row['unique'] += 1
             baseline = coverage[city, month]
             check(counts['raw'] == int(baseline['records']) and
                   counts['empty'] == int(baseline['empty_lists']) and
@@ -174,7 +200,7 @@ def read_trends(source, cities, match):
         if archive:
             archive.close()
     check(not expected, 'Incomplete archive set')
-    return daily, labels, log
+    return daily, labels, log, audit
 
 
 def main():
@@ -187,9 +213,13 @@ def main():
                   'İnce', 'Emine Erdoğan', 'Mustafa Kemal Atatürk', '#14MartTıpBayramı']:
         check(not match(label), label)
     check(match('#YeşilSolParti') == {'YEŞİLLER VE SOL GELECEK PARTİSİ'}, 'YSP')
+    for label in ['#HDP', 'DEM Parti', 'Yeşil Sol', 'Halkların Demokratik Partisi']:
+        check(match(label) == {YSP}, label)
+    check(match('HDP CHP') == {YSP, 'CUMHURİYET HALK PARTİSİ'}, 'Multi-party topic')
+    check(not match('Demet Akalın') and not match('Demokrasi'), 'DEM false positive')
     check(match('#AKPyeOyYok') == {'ADALET VE KALKINMA PARTİSİ'}, 'AKP')
     check(match('#KemalKılıcdaroglu') == {'Kemal Kılıçdaroğlu'}, 'Candidate names')
-    daily, labels, log = read_trends(source, cities, match)
+    daily, labels, log, audit = read_trends(source, cities, match)
     totals = defaultdict(Counter)
     days = Counter()
     for (city, rnd, date), counts in daily.items():
@@ -212,6 +242,17 @@ def main():
         merged.append([city, race, rnd, name, *PERIODS[rnd], count, valid,
                        f'{100*count/valid:.6f}', n, hits, visibility, status])
     OUT.mkdir(exist_ok=True)
+    comparisons = []
+    for (city, rnd), total in sorted(totals.items()):
+        a = audit[city, rnd]
+        n = total['lists']
+        check(a['unique'] == total[YSP] == a['ysp'] + a['hdp'] + a['dem'] - a['extra'],
+              f'Grouped count mismatch in {city}, window {rnd}')
+        comparisons.append([city, rnd, n, a['ysp'], a['hdp'], a['dem'], a['overlap'],
+                            a['extra'], a['unique'], f"{100*a['ysp']/n:.6f}",
+                            f"{100*a['unique']/n:.6f}"])
+    write('grouped_visibility', 'province window_round valid_lists ysp_lists hdp_lists dem_lists '
+          'multi_label_lists extra_hits_removed unique_lists ysp_pct grouped_pct', comparisons)
     write('elections_merged', 'province election round name start_date end_date votes '
           'valid_votes vote_pct valid_lists matched_lists visibility_pct match_status', merged)
     write('cleaning_log', 'province month raw duplicate_time empty outside_windows kept_r1 kept_r2', log)
